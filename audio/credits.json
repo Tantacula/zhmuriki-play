@@ -1,0 +1,59 @@
+{
+  "menu": {
+    "title": "BIT SPACE (FTL Inspired) [LOOP]",
+    "artist": "Beam Theory",
+    "scene": "Главное меню",
+    "file": "menu.mp3",
+    "durationSeconds": 143.28,
+    "source": "https://opengameart.org/content/bit-space-ftl-inspired-loop-0",
+    "license": "OGA-BY 3.0",
+    "licenseUrl": "https://static.opengameart.org/OGA-BY-3.0.txt",
+    "changes": "Оригинальная запись без изменений. Громкость настроена при воспроизведении."
+  },
+  "tutorial": {
+    "title": "ScannerTek",
+    "artist": "SouljahdeShiva",
+    "scene": "Обучение в подвале",
+    "file": "tutorial.mp3",
+    "durationSeconds": 193.33,
+    "source": "https://opengameart.org/content/scannertek",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Оригинальная запись без изменений. Громкость настроена при воспроизведении."
+  },
+  "game": {
+    "title": "Rushing Rooms",
+    "artist": "Patrick Maney",
+    "scene": "Особняк, оба этажа",
+    "file": "game.mp3",
+    "durationSeconds": 109.9,
+    "sourceTitle": "Rushing Rooms | Intense track",
+    "source": "https://opengameart.org/content/rushing-rooms-intense-track",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Оригинальная запись без изменений. Громкость настроена при воспроизведении."
+  },
+  "ambient": {
+    "title": "Post Apocalyptic Wastelands",
+    "artist": "Juhani Junkala (SubspaceAudio)",
+    "scene": "После сауны, пока осталась охрана",
+    "file": "ambient.mp3",
+    "durationSeconds": 323.85,
+    "sourceTitle": "Horror Atmosphere",
+    "source": "https://opengameart.org/node/79273",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Выровнена громкость, запись преобразована в MP3. Игра начинает воспроизведение с 1 мин 36 с."
+  },
+  "return": {
+    "title": "Dark Place (loop)",
+    "artist": "SkyleTheFrench",
+    "scene": "Зачистка завершена, возвращение к машине",
+    "file": "return.mp3",
+    "durationSeconds": 54.86,
+    "source": "https://opengameart.org/content/dark-place-loop",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Добавлены клавишные с задержкой, стереореверберация и фоновый шум."
+  }
+}

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#110d21" />
+    <title>Жмурики • Музыка и звуки</title>
+    <link rel="icon" href="../icon.svg" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        color-scheme: dark;
+        margin: 0;
+        color: #ffeacf;
+        background: radial-gradient(ellipse at 68% 0%, #38152e 0%, #110e21 55%, #09091a 100%);
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        width: min(920px, 92vw);
+        margin: auto;
+        padding: 32px 0;
+      }
+      a {
+        color: #81ece0;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 4px;
+      }
+      a:hover {
+        color: #ffb7a9;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 3px solid #fe3969;
+        padding: 18px 0 24px;
+        gap: 1em;
+      }
+      img {
+        width: 39%;
+        image-rendering: pixelated;
+        filter: drop-shadow(0 8px 0 #07061a);
+      }
+      h1 {
+        font:
+          bold italic clamp(35px, 8vw, 84px)/1 Arial,
+          sans-serif;
+        text-transform: uppercase;
+        margin: 0 0 16px;
+        color: #ffcb98;
+        text-shadow:
+          0 3px #eb315c,
+          -2px 6px #9a114d,
+          -5px 10px #080718;
+        letter-spacing: -0.05em;
+      }
+      h2 {
+        font-size: clamp(20px, 3vw, 26px);
+        line-height: 1.15;
+        margin: 6px 0;
+      }
+      b {
+        font: bold 14px/1.6 monospace;
+        color: #ff7594;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+      }
+      section {
+        display: grid;
+        grid-template-columns: 1fr 40%;
+        gap: 1em;
+        align-items: center;
+        padding: 20px 8px;
+        border-bottom: 1px solid #56405d;
+      }
+      audio {
+        width: 100%;
+        height: 44px;
+      }
+      p {
+        color: #d8cbde;
+        font-size: 14px;
+        margin: 0.4em 0;
+      }
+      footer {
+        margin-top: 20px;
+        font-size: 14px;
+      }
+      @media (max-width: 680px) {
+        section {
+          grid-template-columns: 1fr;
+          gap: 8px;
+        }
+        main {
+          padding-top: 18px;
+        }
+        header {
+          padding-bottom: 18px;
+        }
+        h1 {
+          font-size: 10vw;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a href="../">← К игре</a>
+      <header>
+        <div>
+          <h1>Жмурики</h1>
+          <b>Музыка и звуки · Декабрь 1996</b>
+        </div>
+        <img src="../vaz2109.png" alt="Вишнёвая девятка" />
+      </header>
+      <section>
+        <div>
+          <b>01 / Главное меню</b>
+          <h2>BIT SPACE (FTL Inspired) [LOOP]</h2>
+          <p>
+            Beam Theory ·
+            <a href="https://opengameart.org/content/bit-space-ftl-inspired-loop-0">Оригинал</a> ·
+            <a rel="license" href="https://static.opengameart.org/OGA-BY-3.0.txt">OGA-BY 3.0</a>
+          </p>
+          <p>Оригинальная запись. Громкость настроена в плеере.</p>
+        </div>
+        <audio controls loop preload="metadata" src="./menu.mp3" aria-label="Музыка главного меню"></audio>
+      </section>
+      <section>
+        <div>
+          <b>02 / Обучение в подвале</b>
+          <h2>ScannerTek</h2>
+          <p>
+            SouljahdeShiva ·
+            <a href="https://opengameart.org/content/scannertek">Оригинал</a> ·
+            <a rel="license" href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>
+          </p>
+          <p>Оригинальная запись без изменений. В игре отрегулирована громкость воспроизведения.</p>
+        </div>
+        <audio controls loop preload="metadata" src="./tutorial.mp3" aria-label="Музыка обучения"></audio>
+      </section>
+      <section>
+        <div>
+          <b>03 / Особняк · оба этажа</b>
+          <h2>Rushing Rooms</h2>
+          <p>
+            Patrick Maney ·
+            <a href="https://opengameart.org/content/rushing-rooms-intense-track"
+              >Rushing Rooms | Intense track</a
+            >
+            ·
+            <a rel="license" href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>
+          </p>
+          <p>Оригинальная запись без изменений. В игре отрегулирована громкость воспроизведения.</p>
+        </div>
+        <audio controls loop preload="metadata" src="./game.mp3" aria-label="Музыка уровня"></audio>
+      </section>
+      <section>
+        <div>
+          <b>04 / После сауны, пока осталась охрана</b>
+          <h2>Post Apocalyptic Wastelands</h2>
+          <p>
+            Juhani Junkala (SubspaceAudio) · <a href="https://opengameart.org/node/79273">Оригинал</a> ·
+            <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>
+          </p>
+        </div>
+        <audio controls loop preload="metadata" src="./ambient.mp3" aria-label="Музыка после сауны"></audio>
+      </section>
+      <section>
+        <div>
+          <b>05 / Возвращение к машине</b>
+          <h2>Dark Place (loop)</h2>
+          <p>
+            SkyleTheFrench · <a href="https://opengameart.org/content/dark-place-loop">Оригинал</a> ·
+            <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>
+          </p>
+          <p>В игровой версии добавлены клавишные с эхом и тихий фоновый шум.</p>
+        </div>
+        <audio controls loop preload="metadata" src="./return.mp3" aria-label="Музыка возвращения"></audio>
+      </section>
+      <section>
+        <div>
+          <b>06 / Звуки игры</b>
+          <h2>От щелчка до шума пара</h2>
+          <p>Эффекты и их варианты звучат по очереди. Исходные записи по лицензии CC0.</p>
+          <p>
+            Kenney · <a href="https://kenney.nl/assets/impact-sounds">Удары и шаги</a> ·
+            <a href="https://kenney.nl/assets/rpg-audio">Двери и предметы</a> ·
+            <a href="https://kenney.nl/assets/interface-sounds">Интерфейс</a>
+          </p>
+          <p>
+            <a href="https://opengameart.org/content/dog-barking-mono">Лай</a> — Brandon Morris ·
+            <a href="https://opengameart.org/content/glass-break">Стекло</a> — Till Behrend
+          </p>
+        </div>
+        <audio controls preload="metadata" src="./fx.mp3" aria-label="Звуковые эффекты"></audio>
+      </section>
+      <footer>
+        <p>
+          В предыдущих версиях звучали
+          <a href="https://opengameart.org/content/vintage-menu">Vintage Menu</a> (iamoneabe) в меню,
+          <a href="https://opengameart.org/content/cyber-runner-music">Cyber Runner Music</a> (Ansimuz) и
+          <a href="https://opengameart.org/content/electric-city">Electric City, Part 2</a> (Tsorthan Grove)
+          на уровне.
+        </p>
+        <a href="./credits.json">Авторы музыки для титров (JSON)</a> ·
+        <a href="https://opengameart.org/">Каталог OpenGameArt ↗</a>
+      </footer>
+    </main>
+    <script>
+      const tracks = document.querySelectorAll('audio')
+      for (const a of tracks) {
+        const mix = { './menu.mp3': 0.26, './tutorial.mp3': 0.45, './game.mp3': 0.325 }
+        a.volume = mix[a.getAttribute('src')] ?? 0.65
+        a.addEventListener('play', () => {
+          for (const other of tracks) if (other !== a) other.pause()
+        })
+      }
+    </script>
+  </body>
+</html>
