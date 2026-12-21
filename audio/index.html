@@ -247,7 +247,19 @@
       </section>
       <section>
         <div>
-          <b>08 / Звуки игры</b>
+          <b>08 / Интро · телевизор</b>
+          <h2>Нулевой провод</h2>
+          <p>
+            Жмурики · <a href="./neutral-wire.mp3">Оригинал</a> ·
+            <a href="./index.html#original-music">Оригинальная музыка проекта</a>
+          </p>
+          <p>Трек начинается с первого кадра выключенного телевизора.</p>
+        </div>
+        <audio controls loop preload="metadata" src="./neutral-wire.mp3" aria-label="Музыка вступления"></audio>
+      </section>
+      <section>
+        <div>
+          <b>09 / Звуки игры</b>
           <h2>От щелчка до шума пара</h2>
           <p>Эффекты и их варианты звучат по очереди. Исходные записи по лицензии CC0.</p>
           <p>
@@ -262,7 +274,22 @@
         </div>
         <audio controls preload="metadata" src="./fx.mp3" aria-label="Звуковые эффекты"></audio>
       </section>
+      <section>
+        <div>
+          <b>10 / Интро</b>
+          <h2>У раковины</h2>
+          <p>
+            Joseph Sardin · <a href="https://bigsoundbank.com/man-vomiting-1-s2496.html">Man vomiting #1</a> ·
+            <a href="https://bigsoundbank.com/man-vomiting-3-s2498.html">Man vomiting #3</a> ·
+            <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>
+          </p>
+        </div>
+        <audio controls preload="metadata" src="./retch.mp3" aria-label="Сцена у раковины"></audio>
+      </section>
       <footer>
+        <p id="original-music">
+          «Нулевой провод» написан для «Жмуриков». Отдельная лицензия на распространение записи не указана.
+        </p>
         <p>
           В предыдущих версиях звучали
           <a href="https://opengameart.org/content/vintage-menu">Vintage Menu</a> (iamoneabe) в меню,
@@ -277,7 +304,7 @@
     <script>
       const tracks = document.querySelectorAll('audio')
       for (const a of tracks) {
-        const mix = { './menu.mp3': 0.26, './tutorial.mp3': 0.45, './market-combat.mp3': 0.33, './game.mp3': 0.325 }
+        const mix = { './menu.mp3': 0.26, './tutorial.mp3': 0.45, './neutral-wire.mp3': 0.4, './market-combat.mp3': 0.33, './game.mp3': 0.325 }
         a.volume = mix[a.getAttribute('src')] ?? 0.65
         a.addEventListener('play', () => {
           for (const other of tracks) if (other !== a) other.pause()

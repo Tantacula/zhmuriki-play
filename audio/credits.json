@@ -21,6 +21,17 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "changes": "Оригинальная запись без изменений. Громкость настроена при воспроизведении."
   },
+  "neutral-wire": {
+    "title": "Нулевой провод",
+    "artist": "Жмурики",
+    "scene": "Интро · телевизор перед квартирой",
+    "file": "neutral-wire.mp3",
+    "durationSeconds": 201.6,
+    "source": "./neutral-wire.mp3",
+    "license": "Оригинальная музыка проекта",
+    "licenseUrl": "./index.html#original-music",
+    "changes": "Запись без изменений. Громкость настроена при воспроизведении."
+  },
   "market": {
     "title": "gloomy musicTechnoAmbient",
     "artist": "SouljahdeShiva",
