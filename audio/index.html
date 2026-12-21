@@ -178,7 +178,37 @@
       </section>
       <section>
         <div>
-          <b>03 / Особняк · оба этажа</b>
+          <b>03 / Контрольная закупка</b>
+          <h2>gloomy musicTechnoAmbient</h2>
+          <p>
+            SouljahdeShiva ·
+            <a href="https://opengameart.org/content/gloomy-musictechnoambient">Оригинал</a> ·
+            <a rel="license" href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>
+          </p>
+          <p>Оригинальная запись без изменений. Громкость и затухание настроены при воспроизведении.</p>
+        </div>
+        <audio controls loop preload="metadata" src="./market.mp3" aria-label="Музыка рынка"></audio>
+      </section>
+      <section>
+        <div>
+          <b>04 / Контрольная закупка · бой</b>
+          <h2>Crazy, Do You?</h2>
+          <p>
+            © 2026 J.Lang feat. PorchCat ·
+            <a href="https://ccmixter.org/files/djlang59/71395">Оригинал</a> ·
+            <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>
+          </p>
+          <p>
+            Сэмплы PorchCat из <a href="https://ccmixter.org/files/PorchCat/29209">Crazy</a> и
+            <a href="https://ccmixter.org/files/PorchCat/55369">Do You?</a>.
+            Запись без изменений. Громкость настроена при воспроизведении.
+          </p>
+        </div>
+        <audio controls loop preload="metadata" src="./market-combat.mp3" aria-label="Бой на рынке"></audio>
+      </section>
+      <section>
+        <div>
+          <b>05 / Особняк · оба этажа</b>
           <h2>Rushing Rooms</h2>
           <p>
             Patrick Maney ·
@@ -194,7 +224,7 @@
       </section>
       <section>
         <div>
-          <b>04 / После сауны, пока осталась охрана</b>
+          <b>06 / После сауны, пока осталась охрана</b>
           <h2>Post Apocalyptic Wastelands</h2>
           <p>
             Juhani Junkala (SubspaceAudio) · <a href="https://opengameart.org/node/79273">Оригинал</a> ·
@@ -205,7 +235,7 @@
       </section>
       <section>
         <div>
-          <b>05 / Возвращение к машине</b>
+          <b>07 / Возвращение к машине</b>
           <h2>Dark Place (loop)</h2>
           <p>
             SkyleTheFrench · <a href="https://opengameart.org/content/dark-place-loop">Оригинал</a> ·
@@ -217,7 +247,7 @@
       </section>
       <section>
         <div>
-          <b>06 / Звуки игры</b>
+          <b>08 / Звуки игры</b>
           <h2>От щелчка до шума пара</h2>
           <p>Эффекты и их варианты звучат по очереди. Исходные записи по лицензии CC0.</p>
           <p>
@@ -247,7 +277,7 @@
     <script>
       const tracks = document.querySelectorAll('audio')
       for (const a of tracks) {
-        const mix = { './menu.mp3': 0.26, './tutorial.mp3': 0.45, './game.mp3': 0.325 }
+        const mix = { './menu.mp3': 0.26, './tutorial.mp3': 0.45, './market-combat.mp3': 0.33, './game.mp3': 0.325 }
         a.volume = mix[a.getAttribute('src')] ?? 0.65
         a.addEventListener('play', () => {
           for (const other of tracks) if (other !== a) other.pause()

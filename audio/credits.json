@@ -21,6 +21,30 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "changes": "Оригинальная запись без изменений. Громкость настроена при воспроизведении."
   },
+  "market": {
+    "title": "gloomy musicTechnoAmbient",
+    "artist": "SouljahdeShiva",
+    "scene": "Контрольная закупка",
+    "file": "market.mp3",
+    "durationSeconds": 116.64,
+    "source": "https://opengameart.org/content/gloomy-musictechnoambient",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Оригинальная запись без изменений. Громкость и затухание настроены при воспроизведении."
+  },
+  "market-combat": {
+    "title": "Crazy, Do You?",
+    "artist": "J.Lang",
+    "scene": "Контрольная закупка · бой",
+    "file": "market-combat.mp3",
+    "durationSeconds": 192.06,
+    "source": "https://ccmixter.org/files/djlang59/71395",
+    "copyright": "© 2026 J.Lang",
+    "samples": "PorchCat — «Crazy» и «Do You?»",
+    "license": "CC BY-NC 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "changes": "Оригинальная запись без изменений. Громкость настроена при воспроизведении."
+  },
   "game": {
     "title": "Rushing Rooms",
     "artist": "Patrick Maney",
