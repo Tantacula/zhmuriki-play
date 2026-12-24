@@ -208,7 +208,17 @@
       </section>
       <section>
         <div>
-          <b>05 / Особняк · оба этажа</b>
+          <b>Ёлочка мне нравится · интро, заставка и спокойный режим</b>
+          <h2>Ток в стенах</h2>
+          <p>Жмурики · <a href="./current-in-the-walls.mp3">Оригинал</a> ·
+            <a href="./index.html#original-music">Оригинальная музыка проекта</a>
+          </p>
+        </div>
+        <audio controls loop preload="metadata" src="./current-in-the-walls.mp3" aria-label="Лесобаза до боя"></audio>
+      </section>
+      <section>
+        <div>
+          <b>Ёлочка мне нравится · бой</b>
           <h2>Rushing Rooms</h2>
           <p>
             Patrick Maney ·
@@ -220,7 +230,17 @@
           </p>
           <p>Оригинальная запись без изменений. В игре отрегулирована громкость воспроизведения.</p>
         </div>
-        <audio controls loop preload="metadata" src="./game.mp3" aria-label="Музыка уровня"></audio>
+        <audio controls loop preload="metadata" src="./game.mp3" aria-label="Бой на лесобазе"></audio>
+      </section>
+      <section>
+        <div>
+          <b>05 / С лёгким паром! · оба этажа</b>
+          <h2>Churchlike (Forest Loop)</h2>
+          <p>© 2024 mwic · Сэмплы Kirkoid · <a href="https://ccmixter.org/files/mwic/68105">ccMixter</a> ·
+          <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></p>
+          <p>Повторены фразы, сведён цикл и дописаны четыре такта клавишных.</p>
+        </div>
+        <audio controls loop preload="metadata" src="./Churchlike-loop.ogg" aria-label="Музыка особняка"></audio>
       </section>
       <section>
         <div>
@@ -288,7 +308,7 @@
       </section>
       <footer>
         <p id="original-music">
-          «Нулевой провод» написан для «Жмуриков». Отдельная лицензия на распространение записи не указана.
+          «Нулевой провод» и «Ток в стенах» написаны для «Жмуриков». Отдельная лицензия на распространение записей не указана.
         </p>
         <p>
           В предыдущих версиях звучали
@@ -304,7 +324,7 @@
     <script>
       const tracks = document.querySelectorAll('audio')
       for (const a of tracks) {
-        const mix = { './menu.mp3': 0.26, './tutorial.mp3': 0.45, './neutral-wire.mp3': 0.4, './market-combat.mp3': 0.33, './game.mp3': 0.325 }
+        const mix = { './Churchlike-loop.ogg': 0.36, './menu.mp3': 0.26, './tutorial.mp3': 0.45, './neutral-wire.mp3': 0.4, './market-combat.mp3': 0.33, './current-in-the-walls.mp3': 0.4, './game.mp3': 0.27 }
         a.volume = mix[a.getAttribute('src')] ?? 0.65
         a.addEventListener('play', () => {
           for (const other of tracks) if (other !== a) other.pause()

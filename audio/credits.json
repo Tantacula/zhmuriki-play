@@ -57,16 +57,16 @@
     "changes": "Оригинальная запись без изменений. Громкость настроена при воспроизведении."
   },
   "game": {
-    "title": "Rushing Rooms",
-    "artist": "Patrick Maney",
-    "scene": "Особняк, оба этажа",
-    "file": "game.mp3",
-    "durationSeconds": 109.9,
-    "sourceTitle": "Rushing Rooms | Intense track",
-    "source": "https://opengameart.org/content/rushing-rooms-intense-track",
-    "license": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "changes": "Оригинальная запись без изменений. Громкость настроена при воспроизведении."
+    "title": "Churchlike (Forest Loop)",
+    "artist": "mwic",
+    "samples": "Kirkoid",
+    "scene": "С лёгким паром! · оба этажа до финала в сауне",
+    "file": "Churchlike-loop.ogg",
+    "durationSeconds": 331.2,
+    "source": "https://ccmixter.org/files/mwic/68105",
+    "license": "CC BY-NC 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "changes": "Зацикленный монтаж с повтором фраз и новой партией клавишных."
   },
   "ambient": {
     "title": "Post Apocalyptic Wastelands",
@@ -90,5 +90,28 @@
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "changes": "Добавлены клавишные с задержкой, стереореверберация и фоновый шум."
+  },
+  "current-in-the-walls": {
+    "title": "Ток в стенах",
+    "artist": "Жмурики",
+    "scene": "Ёлочка мне нравится · интро, заставка и спокойный режим",
+    "file": "current-in-the-walls.mp3",
+    "durationSeconds": 192,
+    "source": "./current-in-the-walls.mp3",
+    "license": "Оригинальная музыка проекта",
+    "licenseUrl": "./index.html#original-music",
+    "changes": "Запись без изменений. Громкость настроена при воспроизведении."
+  },
+  "forest-combat": {
+    "title": "Rushing Rooms",
+    "artist": "Patrick Maney",
+    "scene": "Ёлочка мне нравится · бой на лесобазе",
+    "file": "game.mp3",
+    "durationSeconds": 109.9,
+    "sourceTitle": "Rushing Rooms | Intense track",
+    "source": "https://opengameart.org/content/rushing-rooms-intense-track",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Оригинальная запись без изменений. Громкость настроена при воспроизведении."
   }
 }
